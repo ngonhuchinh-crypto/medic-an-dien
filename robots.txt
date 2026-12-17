@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ngonhuchinh-crypto.github.io/medic-an-dien/sitemap.xml
